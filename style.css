@@ -65,5 +65,6 @@ footer a { display: inline-block; padding: .2em 0; }
   h2, h3, .where { margin-bottom: .75em; }
   h3:has(+ .where) { margin-bottom: 0; }
   nav { font-size: min(1.0625rem, 4.3vw); }
+  .network img { object-position: 50% 50%; }
   .plate figure { margin-bottom: 2rem; }
 }
